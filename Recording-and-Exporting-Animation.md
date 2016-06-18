@@ -2,7 +2,8 @@
 MSPhysics Replay allows recording simulation into an animation. The benefit of an animation is that it can be replayed and exported into a sequence of images or rendering files.
 
 ## Using Replay
-Follow these steps to record a simulation
+Follow these steps to record a simulation:
+
 1. Open a SketchUp model desired for recording.
 2. Enable Replay recording.
 3. Play simulation.
@@ -13,6 +14,7 @@ Follow these steps to record a simulation
 
 ## Exporting Animation
 Once a simulation is recorded, the animation can be exported into a sequence of images, skp files, Kerkythey rendering files, and/or SkIndigo rendering files. Follow the steps:
+
 1. Navigate to <i>(Menu) Extensions -> MSPhysics</i> and select one of the desired formats below:
    - <i>Export Replay to Images</i>
    - <i>Export Replay to SKP</i>
