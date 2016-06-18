@@ -5,7 +5,8 @@ MSPhysics Replay allows recording simulation into an animation. The benefit of a
 Follow these steps to record a simulation:
 
 1. Open a SketchUp model desired for recording.
-2. Enable Replay recording. https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/toggle_record.png
+2. Enable Replay recording.
+https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/toggle_record.png
 3. Play simulation. https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/play_simulation.png
 4. Reset simulation when desired. https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/reset_simulation.png
 5. Press YES to save animation. https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/save_animation.png
