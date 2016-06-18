@@ -6,15 +6,15 @@ Follow these steps to record a simulation:
 
 1. Open a SketchUp model desired for recording.
 2. Enable Replay recording.
-https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/toggle_record.png
+![Toggling Record](https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/toggle_record.png)
 3. Play simulation.
-https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/play_simulation.png
+![Playing Simulation](https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/play_simulation.png)
 4. Reset simulation when desired.
-https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/reset_simulation.png
+![Resetting Simulation](https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/reset_simulation.png)
 5. Press YES to save animation.
-https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/save_animation.png
+![Saving Animation](https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/save_animation.png)
 5. (Optional) Use the Replay toolbar to replay the record animation to inspect if the animation turned out as desired.
-https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/replay_toolbar.png
+![Replay Toolbar](https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/replay_toolbar.png)
 6. If you're satisfied with the results you may export it into the formats listed below; otherwise, you may either discard the recorded animation and/or try again from step 3.
 ![Discarding Animation](https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/discard_animation.png)
 
