@@ -7,11 +7,11 @@ Follow these steps to record a simulation:
 1. Open a SketchUp model desired for recording.
 2. Enable Replay recording.
 
-![Toggling Record](https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/toggle_record.png)
+   ![Toggling Record](https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/toggle_record.png)
 
 3. Play simulation.
 
-![Playing Simulation](https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/play_simulation.png)
+   ![Playing Simulation](https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/play_simulation.png)
 
 4. Reset simulation when desired.
 
