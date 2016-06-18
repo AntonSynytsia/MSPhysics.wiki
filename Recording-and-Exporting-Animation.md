@@ -1,4 +1,4 @@
-# MSPhysics Replay
+## MSPhysics Replay
 MSPhysics Replay allows recording simulation into an animation. The benefit of an animation is that it can be replayed and exported into a sequence of images or rendering files.
 
 ## Using Replay
