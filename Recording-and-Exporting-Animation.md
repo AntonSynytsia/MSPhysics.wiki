@@ -13,7 +13,7 @@ Follow these steps to record a simulation:
 6. If you're satisfied with the results you may export it into the formats listed below; otherwise, you may either discard the recorded animation and/or try again from step 3.
 
 ## Exporting Animation
-Once a simulation is recorded, the animation can be exported into a sequence of images, skp files, Kerkythey rendering files, and/or SkIndigo rendering files. Follow the steps:
+Once a simulation is recorded, the animation can be exported into a sequence of images, SKP files, Kerkythea rendering files, and SkIndigo rendering files. Follow these steps:
 
 1. Navigate to <i>(Menu) Extensions -> MSPhysics</i> and select one of the desired formats below:
    - <i>Export Replay to Images</i>
