@@ -15,10 +15,10 @@ Follow these steps to record a simulation:
 ## Exporting Animation
 Once a simulation is recorded, the animation can be exported into a sequence of images, SKP files, Kerkythea rendering files, and SkIndigo rendering files. Follow these steps:
 
-1. Navigate to <i>(Menu) Extensions -> MSPhysics</i> and select one of the desired formats below:
-   - <i>Export Replay to Images</i>
-   - <i>Export Replay to SKP</i>
-   - <i>Export Replay to Kerkythea</i>
-   - <i>Export Replay to SkIndigo</i>
+1. Navigate to <b>(Menu) Extensions → MSPhysics</b> and select one of the desired formats below:
+   - <b>Export Replay to Images</b>
+   - <b>Export Replay to SKP</b>
+   - <b>Export Replay to Kerkythea</b>
+   - <b>Export Replay to SkIndigo</b>
 2. Go through export options, adjusting the necessary settings, and click OK.
 3. The exported files will appear in the selected folder.
