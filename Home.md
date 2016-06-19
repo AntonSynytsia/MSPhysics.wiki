@@ -8,9 +8,9 @@ As demonstrated in <b>MSPhysics Preview</b> video, MSPhysics could be used to si
 
 The falling bodies and wallstacks could also be recorded and exported into an animation. See this page for instruction on using MSPhysics Replay: [[Recording and Exporting Animation|Recording and Exporting Animation]]
 
-Besides simulating falling bodies, MSPhysics could be used to create controlled vehicles and various mechanisms with some knowledge of using joints. See this page for tutorials: [[Using Joints|Using Joints]]
+With some knowledge of using joints, MSPhysics could be used to create controlled vehicles and various mechanisms. See this page for tutorials: [[Using Joints|Using Joints]]
 
 And with scripting knowledge, MSPhysics can be used to create games and advanced emulators. See this [MIDI Piano](https://www.youtube.com/watch?v=POwOOQ1rsT4) YouTube clip as an example of what is possible with MSPhysics scripting.
 Visit [Scripting Documentation](http://www.rubydoc.info/github/AntonSynytsia/MSPhysics/file/Overview.md) to get started with scripting.
 
-Now finally, besides enjoying the work you've done yourself, you can share it with others. A good place to share MSPhysics models is 3DWarehouse. When uploading a model to 3DWarehouse, add 'MSPhysics' to the tags section so that everyone else could find it. Visit this [MSPhysics 3DWarehouse](https://3dwarehouse.sketchup.com/search.html?q=msphysics&backendClass=entity) link to see what others made.
+Now finally, besides enjoying the work you've done yourself, you can share it with others. A good place to share MSPhysics models is 3DWarehouse. When uploading a model to 3DWarehouse, add 'MSPhysics' to the tags field so that everyone else could find it. Visit this [MSPhysics 3DWarehouse](https://3dwarehouse.sketchup.com/search.html?q=msphysics&backendClass=entity) link to see what others made.
