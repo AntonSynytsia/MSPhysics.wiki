@@ -39,3 +39,4 @@ Once a simulation is recorded, the animation can be exported into a sequence of 
    - <b>Export Replay to SkIndigo</b>
 2. Go through export options, adjusting the necessary settings, and click OK.
 3. The exported files will appear in the selected folder.
+4. The final sequence of exported or rendered images could be combined into a video using Windows Movie Maker, MakeAVI, or any other desired software.
