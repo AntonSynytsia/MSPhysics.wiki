@@ -17,3 +17,4 @@ Notes:
   ![Changing Solver Model](https://github.com/AntonSynytsia/MSPhysics/blob/master/Wiki-Images/changing_solver_model.png)
 
 - If you have bodies that fall from reasonable heights or move at high speeds, enabling continuous collision will prevent them from passing through each other. Continuous collision can be enabled by opening MSPhysics UI, activating the simulation tab, and checking the <b>Continous Collision</b> checkbox option.
+- When dealing with tiny objects (reasonably measured in millimeters), increasing world scale, for example to 10, might improve the quality of simulation. World scale can be changed by opening MSPhysics UI, activating the "Simulation" tab, and changing the "World Scale" parameter.
