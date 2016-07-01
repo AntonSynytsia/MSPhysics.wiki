@@ -9,3 +9,4 @@ Check out this YouTube tutorials on using joints:
 - [Tutorial 01 - Making a Simple Car](https://www.youtube.com/watch?v=snFKSlRScng)
 - [Tutorial 02 - Car with Steering](https://www.youtube.com/watch?v=U4eXsz1fi0M)
 - [Tutorial 03 - Car with Suspension](https://www.youtube.com/watch?v=0CrnsuhQ-fM)
+- [Tutorial 04 - Curvy Joints](https://www.youtube.com/watch?v=dU-KgxKc0ds)
