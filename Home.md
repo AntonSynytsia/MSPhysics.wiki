@@ -13,6 +13,6 @@ With some knowledge of using joints, MSPhysics can be used to create controlled 
 And with scripting knowledge, MSPhysics can be used to create games and advanced emulators. See this [MIDI Piano](https://www.youtube.com/watch?v=POwOOQ1rsT4) YouTube clip as an example of what is possible with MSPhysics scripting.
 Visit [Scripting Documentation](http://www.rubydoc.info/github/AntonSynytsia/MSPhysics/file/Overview.md) to get started with scripting.
 
-To get started, watch these tutorials created by Samuel Ketner, a technical drawing instructor: https://sites.google.com/a/gc.k12.va.us/mr-ketner-s-technical-drawing-class/home/sketchup
+To get started, watch these tutorials created by Samuel Ketner, a technical drawing instructor: https://www.youtube.com/user/samketner/videos?sort=dd&view=0&shelf_id=0
 
 Now finally, besides enjoying the work you've done, you can share it with others. A good place to share MSPhysics models is 3DWarehouse. When uploading a model to 3DWarehouse, add 'MSPhysics' to the tags field so that everyone else could find it. To see what others made, you can go to 3DWarehouse and type in 'MSPhysics' in the search field. You might as well just click on the [link](https://3dwarehouse.sketchup.com/search.html?q=msphysics&backendClass=entity).
